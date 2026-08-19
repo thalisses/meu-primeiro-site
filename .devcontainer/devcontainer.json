@@ -8,7 +8,7 @@
       "onAutoForward": "openPreview"
     }
   },
-  "postCreateCommand": "npm install",
+  "updateContentCommand": "npm install",
   "customizations": {
     "vscode": {
       "extensions": ["ritwickdey.LiveServer", "ecmel.vscode-html-css"]
