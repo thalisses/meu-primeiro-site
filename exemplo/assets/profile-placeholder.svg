@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" role="img" aria-labelledby="title description">
+  <title id="title">Retrato provisório de perfil</title>
+  <desc id="description">Ilustração abstrata em verde, coral e creme para ser substituída por uma imagem pessoal.</desc>
+  <rect width="560" height="640" fill="#174f3b"/>
+  <path d="M0 468 560 302v338H0Z" fill="#ec6a4b"/>
+  <circle cx="282" cy="225" r="112" fill="#f4f1e8"/>
+  <path d="M170 219c18-103 208-135 229 19-57-34-117-52-229-19Z" fill="#17201b"/>
+  <path d="M114 640c12-142 73-221 170-221s164 75 178 221Z" fill="#f4f1e8"/>
+  <circle cx="242" cy="229" r="8" fill="#17201b"/>
+  <circle cx="329" cy="229" r="8" fill="#17201b"/>
+  <path d="M249 291c24 17 49 17 73-1" fill="none" stroke="#17201b" stroke-linecap="round" stroke-width="8"/>
+</svg>

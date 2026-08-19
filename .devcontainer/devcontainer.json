@@ -1,0 +1,17 @@
+{
+  "name": "Meu Primeiro Site",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [5500],
+  "portsAttributes": {
+    "5500": {
+      "label": "Preview do site",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ritwickdey.LiveServer", "ecmel.vscode-html-css"]
+    }
+  }
+}

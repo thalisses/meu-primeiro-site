@@ -1,0 +1,14 @@
+{
+  "name": "meu-primeiro-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto didatico de site pessoal com HTML, CSS e JavaScript.",
+  "scripts": {
+    "dev": "http-server . -a 0.0.0.0 -p 5500 -c-1",
+    "build": "node scripts/validate.mjs",
+    "lint": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
