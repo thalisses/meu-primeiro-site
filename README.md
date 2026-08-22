@@ -17,13 +17,23 @@ A pasta `exemplo/` contém uma possibilidade de resultado. Ela é somente uma re
 
 ## Comece em até 10 minutos
 
-### 1. Abra o Codespaces
+### 1. Crie seu fork
 
 1. No GitHub, abra este repositório.
-2. Selecione **Code** > **Codespaces** > **Create codespace on main**.
+2. No canto superior direito, selecione **Fork**.
+3. Mantenha seu usuário como proprietário e escolha um nome para o repositório.
+4. Selecione **Create fork**.
+5. Confirme que a página aberta mostra seu usuário antes do nome do repositório.
+
+O fork é sua cópia pessoal do projeto. É nele que você vai criar o site, salvar alterações e publicar o resultado sem modificar o repositório original.
+
+### 2. Abra o Codespaces no seu fork
+
+1. Dentro do seu fork, selecione **Code** > **Codespaces**.
+2. Selecione **Create codespace on main**.
 3. Aguarde o VS Code abrir no navegador e o terminal concluir `npm install`.
 
-### 2. Abra a página em branco
+### 3. Abra a página em branco
 
 1. Abra `index.html` no Explorer.
 2. Clique com o botão direito dentro do arquivo.
@@ -40,7 +50,7 @@ npm run dev
 
 Depois, abra a porta `5500` no painel **Ports**. Para interromper o servidor, pressione `Ctrl+C`.
 
-### 3. Abra o chat com IA
+### 4. Abra o chat com IA
 
 1. Selecione o ícone do Copilot na barra superior ou lateral.
 2. Abra o **Chat** e escolha o modo **Agent**.
